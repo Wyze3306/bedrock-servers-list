@@ -1,0 +1,17 @@
+{
+  "name": "CasesCraft",
+  "ip": "casescraft.org",
+  "port": 19132,
+  "description": "CasesCraft is a Russian-speaking Minecraft Bedrock survival server for mobile and Windows. Claim land, build a protected base, join a clan, trade at the player auction and compete in Block Party and other events. Use /ccstart for the starter guide and /sirius for quests and tournaments.",
+  "lang": "en",
+  "image": "https://casescraft.org/assets/casescraft-logo.png",
+  "website": "https://casescraft.org/",
+  "tags": [
+    "Survival",
+    "SMP",
+    "Economy",
+    "Factions",
+    "Minigames",
+    "PvP"
+  ]
+}
