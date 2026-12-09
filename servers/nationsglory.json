@@ -1,0 +1,18 @@
+{
+  "name": "NationsGlory",
+  "ip": "ngbe.gg",
+  "port": 19132,
+  "description": "Survie modée , earth , pays et pvp ",
+  "lang": "fr",
+  "image": "https://files.nationsglory.fr/medias/0L7f9XEkDSZY.svg",
+  "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/mon-serveur.png",
+  "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/mon-serveur.jpg",
+  "gallery": [
+    "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/mon-serveur-0.jpg"
+  ],
+  "country": "France",
+  "version": "1.26.70",
+  "website": "https://nationsglory.fr/",
+  "discord": "https://discord.gg/VRXf9DSwg7",
+  "tags": ["Survival", "Factions", "PvP", "Semi-Vanilla"]
+}
