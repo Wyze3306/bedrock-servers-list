@@ -25,5 +25,7 @@
     "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hyping-1.jpg",
     "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hyping-2.jpg",
     "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hyping-3.jpg"
-  ]
+  ],
+  "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/hyping.png",
+  "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/hyping.jpg"
 }
