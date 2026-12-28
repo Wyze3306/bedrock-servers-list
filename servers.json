@@ -2884,6 +2884,31 @@
     "source": "https://minecraftpocket-servers.com/server/132145/"
   },
   {
+    "id": "casescraft",
+    "name": "CasesCraft",
+    "ip": "casescraft.org",
+    "port": 19132,
+    "lang": "en",
+    "description": "CasesCraft is a Russian-speaking Minecraft Bedrock survival server for mobile and Windows. Claim land, build a protected base, join a clan, trade at the player auction and compete in Block Party and other events. Use /ccstart for the starter guide and /sirius for quests and tournaments.",
+    "image": "https://casescraft.org/assets/casescraft-logo.png",
+    "logo": "",
+    "cover": "",
+    "gallery": [],
+    "country": "",
+    "version": "",
+    "website": "https://casescraft.org/",
+    "discord": "",
+    "tags": [
+      "Survival",
+      "SMP",
+      "Economy",
+      "Factions",
+      "Minigames",
+      "PvP"
+    ],
+    "source": ""
+  },
+  {
     "id": "catcraft-survival",
     "name": "Catcraft Survival",
     "ip": "bedrock.catcraft.net",

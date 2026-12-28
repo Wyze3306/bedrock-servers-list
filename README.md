@@ -48,7 +48,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 ## Server list
 
 <!-- SERVERS:START -->
-**660 servers** · languages: `en` 393, `fr` 46, `id` 39, `tr` 38, `es` 32, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
+**661 servers** · languages: `en` 394, `fr` 46, `id` 39, `tr` 38, `es` 32, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
 
 | Server | IP | Port | Lang | Description |
 |---|---|---|---|---|
@@ -149,6 +149,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Bumblecraft](http://Bumblecraft.net) | `play.bumblecraft.net` | `19132` | en | No description provided. |
 | [Cake SMP](https://cakesmp.tebex.io/) | `cakesmp.com` | `19132` | en | Looking for a survival experience that's a piece of CAKE?!   CakeSMP is a community-driven SMP focused on chill vibes... |
 | Caraillenoir | `caraillenoir.com` | `19132` | fr | No description provided. |
+| [CasesCraft](https://casescraft.org/) | `casescraft.org` | `19132` | en | CasesCraft is a Russian-speaking Minecraft Bedrock survival server for mobile and Windows. Claim land, build a protec... |
 | [Catcraft Survival](https://catcraft.net) | `bedrock.catcraft.net` | `19132` | en | 🌟Welcome to CatCraft! Enjoy instant tree chopping🌳 & veinmining ores⛏️, engage in a player-driven diamond economy💎, a... |
 | [Catlix Network](https://catlix.net) | `play.catlix.net` | `19132` | ro | No description provided. |
 | [Celestia Kitmap](http://celestiamc.fr) | `play.celestiamc.fr` | `19132` | fr | Célestia KitMap V1 |
