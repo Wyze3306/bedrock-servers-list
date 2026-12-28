@@ -924,7 +924,7 @@
   },
   {
     "id": "applemc-the-fruitiest-network",
-    "name": "APPLEMC The Fruitiest Network",
+    "name": "AppleMC",
     "ip": "play.applemc.fun",
     "port": 19132,
     "lang": "en",
@@ -1938,8 +1938,8 @@
     "lang": "en",
     "description": "Blockfun is a brand new SMP Network! We plan on becoming a one-stop network for all and any SMP gameplay desires! Here's what we've got so far:\n\n• Lifesteal: Fight your enemies, get rich, climb the social ladder and take on exciting challenges!\n\n• Wild Kits: Enhance your PvP skills by challenging formidable rivals, with leaderboards!\n\n• BoxSMP: Land in a world of your own and complete tasks to gain more space!\n\n• EarthSMP: Explore uncharted lands, conquer, trade resources, and build alliances!\n\nWe allow both Java and Bedrock players to join!\n\n[Version 1.8 - 1.23]\n\nServer IP: play.blockfun.store\n\nDiscord: discord.gg/blockfun",
     "image": "",
-    "logo": "",
-    "cover": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/bananasmp.png",
+    "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/bananasmp.jpg",
     "gallery": [],
     "country": "United States of America",
     "version": "26.60",
@@ -2086,38 +2086,6 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/133932/"
-  },
-  {
-    "id": "bedwars-new-game",
-    "name": "Bedwars & New Game",
-    "ip": "play.cubecraft.net",
-    "port": 19132,
-    "lang": "en",
-    "description": "CubeCraft Games is one of the largest and longest-running Minecraft networks, offering a wide selection of multiplayer games for Minecraft Bedrock Edition.\n\nCompete in popular modes such as EggWars, SkyWars, Lucky Islands, Skyblock, and more. Whether you enjoy team-based battles, solo competition, survival challenges, or progression-focused gameplay, CubeCraft provides experiences for different playstyles.\n\nThe network includes a built-in friends and party system, allowing players to join games together easily. Players can also earn rewards, collect cosmetic items, participate in seasonal events, and discover regularly updated maps and content.\n\nCubeCraft supports the latest stable version of Minecraft Bedrock Edition and can be joined through the Featured Servers menu or with the address play.cubecraft.net.",
-    "image": "",
-    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/bedwars-new-game.png",
-    "cover": "",
-    "gallery": [
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/bedwars-new-game-0.jpg"
-    ],
-    "country": "France",
-    "version": "26.60",
-    "website": "https://www.cubecraft.net/",
-    "discord": "",
-    "tags": [
-      "Minigames",
-      "Skyblock",
-      "Skywars",
-      "Survival",
-      "PvP",
-      "Economy",
-      "SMP",
-      "Cross-Play",
-      "Adventure",
-      "Vote Reward",
-      "Vanilla"
-    ],
-    "source": "https://minecraftpocket-servers.com/server/87450/"
   },
   {
     "id": "belsarun-network",
@@ -4353,6 +4321,38 @@
     "source": "https://minecraftpocket-servers.com/server/130580/"
   },
   {
+    "id": "bedwars-new-game",
+    "name": "CubeCraft",
+    "ip": "play.cubecraft.net",
+    "port": 19132,
+    "lang": "en",
+    "description": "CubeCraft Games is one of the largest and longest-running Minecraft networks, offering a wide selection of multiplayer games for Minecraft Bedrock Edition.\n\nCompete in popular modes such as EggWars, SkyWars, Lucky Islands, Skyblock, and more. Whether you enjoy team-based battles, solo competition, survival challenges, or progression-focused gameplay, CubeCraft provides experiences for different playstyles.\n\nThe network includes a built-in friends and party system, allowing players to join games together easily. Players can also earn rewards, collect cosmetic items, participate in seasonal events, and discover regularly updated maps and content.\n\nCubeCraft supports the latest stable version of Minecraft Bedrock Edition and can be joined through the Featured Servers menu or with the address play.cubecraft.net.",
+    "image": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/bedwars-new-game.png",
+    "cover": "",
+    "gallery": [
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/bedwars-new-game-0.jpg"
+    ],
+    "country": "France",
+    "version": "26.60",
+    "website": "https://www.cubecraft.net/",
+    "discord": "",
+    "tags": [
+      "Minigames",
+      "Skyblock",
+      "Skywars",
+      "Survival",
+      "PvP",
+      "Economy",
+      "SMP",
+      "Cross-Play",
+      "Adventure",
+      "Vote Reward",
+      "Vanilla"
+    ],
+    "source": "https://minecraftpocket-servers.com/server/87450/"
+  },
+  {
     "id": "cubix-transfer",
     "name": "Cubix-Transfer",
     "ip": "cubixstudio.eu",
@@ -5956,7 +5956,7 @@
   },
   {
     "id": "fadecloud-gens-release-in-now",
-    "name": "FadeCloud GENS RELEASE IN NOW",
+    "name": "FadeCloud",
     "ip": "mp.fadecloud.com",
     "port": 19132,
     "lang": "en",
@@ -6764,6 +6764,38 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/133848/"
+  },
+  {
+    "id": "new-game-blasterwars",
+    "name": "Galaxite",
+    "ip": "play.galaxite.net",
+    "port": 19132,
+    "lang": "en",
+    "description": "Galaxite is a featured Bedrock Edition Minecraft Server, made by Blockception.\n\nPlayers can choose 6 game modes to play; Core Wars, Prop Hunt, Fill The Gaps, Chronos, Hyper Racers and Rush. They can play with friends, earn achievements and try and get onto the leader boards. Galaxite has a small but friendly player base on Minecraft Bedrock Edition.",
+    "image": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/new-game-blasterwars.png",
+    "cover": "",
+    "gallery": [],
+    "country": "United Kingdom",
+    "version": "1.0.0",
+    "website": "http://Galaxite.net",
+    "discord": "",
+    "tags": [
+      "Battle Royale",
+      "BlockHunt",
+      "Creative",
+      "Minigames",
+      "Parkour",
+      "PvP",
+      "Survival",
+      "Economy",
+      "SMP",
+      "Cross-Play",
+      "Adventure",
+      "Vote Reward",
+      "Vanilla"
+    ],
+    "source": "https://minecraftpocket-servers.com/server/112268/"
   },
   {
     "id": "gameland",
@@ -7779,42 +7811,6 @@
     "source": "https://minecraftpocket-servers.com/server/82450/"
   },
   {
-    "id": "hive-o-ween",
-    "name": "Hive-o-ween",
-    "ip": "hivebedrock.network",
-    "port": 19132,
-    "lang": "en",
-    "description": "The Hive is a large Minecraft Bedrock Edition minigame network offering a wide variety of fast-paced multiplayer experiences.\n\nPlay popular games including BedWars, SkyWars, Murder Mystery, Hide and Seek, DeathRun, Survival Games, Build Battle, Block Drop, Ground Wars, Capture the Flag, Gravity, and more. Compete alone or with friends, earn experience, climb the leaderboards, and unlock new cosmetics as you play.\n\nThe Hive regularly introduces new maps, seasonal events, limited-time modes, and major game updates. With dedicated regions in North America, Europe, and Asia, players are automatically connected to a nearby server for a smoother experience.\n\nJoin The Hive directly from the Featured Servers section of Minecraft Bedrock Edition or connect using the server address.",
-    "image": "",
-    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/hive-o-ween.png",
-    "cover": "",
-    "gallery": [
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-0.jpg",
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-1.jpg",
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-2.jpg",
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-3.jpg"
-    ],
-    "country": "France",
-    "version": "1.0.0",
-    "website": "https://playhive.com/",
-    "discord": "",
-    "tags": [
-      "BedWars",
-      "Capture The Flag",
-      "Murder Mystery",
-      "Skywars",
-      "Survival",
-      "PvP",
-      "Economy",
-      "SMP",
-      "Cross-Play",
-      "Adventure",
-      "Vote Reward",
-      "Vanilla"
-    ],
-    "source": "https://minecraftpocket-servers.com/server/87451/"
-  },
-  {
     "id": "homeless-shelter",
     "name": "Homeless Shelter",
     "ip": "sheltr.duckdns.org",
@@ -8106,8 +8102,8 @@
     "lang": "fr",
     "description": "Hyping est une référence incontournable des serveurs Minecraft en 2025 grâce à son écoute active de sa communauté et des mises à jour ultra régulières.Profite de 2 modes de jeu dynamiques : Survie & Oneblock, le tout sans aucun Pay2Win\n\n+500 000 joueurs nous ont déjà rejoints, pourquoi pas toi ? \n\n> IP Bedrock : PLAY.PLAYHYPING.NET",
     "image": "https://minecraftpocket-servers.com/server/131553/banner-131553-1754571517.png",
-    "logo": "",
-    "cover": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/hyping.png",
+    "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/hyping.jpg",
     "gallery": [
       "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hyping-0.jpg",
       "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hyping-1.jpg",
@@ -8577,6 +8573,35 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/74096/"
+  },
+  {
+    "id": "strike-ffa",
+    "name": "InPvP",
+    "ip": "play.inpvp.net",
+    "port": 19132,
+    "lang": "en",
+    "description": "InPvP is a Minecraft Bedrock Edition network operating several multiplayer servers and experiences across mobile devices, consoles, and Windows.\n\nThe network includes projects such as Mineville Zeqa, MegaSMP, Genwars, and Oneblock Online. Players can discover a variety of gameplay styles, including Earth survival, Prison, Oneblock, Lifesteal, competitive PvP, player economies, progression systems, and community events.\n\nEach InPvP project offers its own worlds, objectives, rankings, and features, giving players a selection of both competitive and progression-focused experiences. Join the network to explore its available servers and find the game mode that suits your playstyle.",
+    "image": "",
+    "logo": "",
+    "cover": "",
+    "gallery": [],
+    "country": "France",
+    "version": "26.60",
+    "website": "https://blog.inpvp.net/",
+    "discord": "",
+    "tags": [
+      "Economy",
+      "LifeSteal",
+      "Prison",
+      "PvP",
+      "Survival",
+      "SMP",
+      "Cross-Play",
+      "Adventure",
+      "Vote Reward",
+      "Vanilla"
+    ],
+    "source": "https://minecraftpocket-servers.com/server/87449/"
   },
   {
     "id": "insanitycraft",
@@ -10070,8 +10095,8 @@
     "lang": "en",
     "description": "We are a semi-vanilla Minecraft server with a unique feature where you can steal hearts from other players. PvP is allowed and players can steal or raid other bases.\n\nWhen you kill someone, you gain +0.5 heart, while the killed player loses -0.5 heart. There is a maximum limit of 20 hearts and a minimum limit of 10 hearts, where you no longer lose hearts.\n\nWe host events at weekends for in-game prizes! We also host giveaways for amazing items, such as ranks, Nitro, and more.\n\nJoin our Discord: https://discord.gg/lifestealsmp\n\nIP: lifestealsmp.com \n\n(Bedrock Port 19132)",
     "image": "https://minecraftpocket-servers.com/server/129496/banner-129496-1791382372.png",
-    "logo": "",
-    "cover": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/lifesteal-smp.png",
+    "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/lifesteal-smp.jpg",
     "gallery": [
       "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/lifesteal-smp-0.jpg"
     ],
@@ -10128,7 +10153,7 @@
     "ip": "play.linesia.net",
     "port": 19132,
     "lang": "fr",
-    "description": "Linesia est un serveur Minecraft Mcpe/Bedrock axé sur le mode de jeu KitMap, une expérience divertissante riche en PvP, avec des rencontres de mobs, des sessions de minage et des aventures palpitantes. En plus de cela, notre serveur propose un système de Faction pour des interactions et des batailles épiques entre les joueurs !\n\nLinesia is a Minecraft Mcpe/Bedrock server focused on the KitMap game mode, an entertaining PvP-rich experience featuring mob encounters, mining sessions and thrilling adventures. On top of this, our server features a Faction system for epic interactions and battles between players !",
+    "description": "Linesia is a Minecraft Bedrock server built around PvP: KitMap (kits, factions and the Warzone) and KitFFA, playable on PC, mobile and console.\n\nYou pick your game in the lobby. The server speaks English, French, German, Spanish and Italian.",
     "image": "https://minecraftpocket-servers.com/server/114106/banner-114106-1645351202.gif",
     "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/linesia.png",
     "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/linesia.jpg",
@@ -11438,7 +11463,7 @@
   },
   {
     "id": "minesuperior-towny-skyblock-survival",
-    "name": "MineSuperior TOWNY SKYBLOCK SURVIVAL",
+    "name": "MineSuperior",
     "ip": "br.mcs.gg",
     "port": 19132,
     "lang": "en",
@@ -12093,38 +12118,6 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/132915/"
-  },
-  {
-    "id": "new-game-blasterwars",
-    "name": "New Game Blasterwars",
-    "ip": "play.galaxite.net",
-    "port": 19132,
-    "lang": "en",
-    "description": "Galaxite is a featured Bedrock Edition Minecraft Server, made by Blockception.\n\nPlayers can choose 6 game modes to play; Core Wars, Prop Hunt, Fill The Gaps, Chronos, Hyper Racers and Rush. They can play with friends, earn achievements and try and get onto the leader boards. Galaxite has a small but friendly player base on Minecraft Bedrock Edition.",
-    "image": "",
-    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/new-game-blasterwars.png",
-    "cover": "",
-    "gallery": [],
-    "country": "United Kingdom",
-    "version": "1.0.0",
-    "website": "http://Galaxite.net",
-    "discord": "",
-    "tags": [
-      "Battle Royale",
-      "BlockHunt",
-      "Creative",
-      "Minigames",
-      "Parkour",
-      "PvP",
-      "Survival",
-      "Economy",
-      "SMP",
-      "Cross-Play",
-      "Adventure",
-      "Vote Reward",
-      "Vanilla"
-    ],
-    "source": "https://minecraftpocket-servers.com/server/112268/"
   },
   {
     "id": "newwind",
@@ -13716,8 +13709,8 @@
     "lang": "en",
     "description": "PocketMobs is a Pokémon server for Minecraft Bedrock, on phone, Xbox, PlayStation, Switch and PC.\n\nSeason 1 is live: join before December 4 and keep the exclusive Founder cape forever.\n\nType /redeem POCKETPAL for a Shiny Eevee and an exclusive cape.\n\nWHAT YOU CAN DO\n\n- Catch over 1,100 Pokémon with real catch rates, and battle with real Pokémon battle rules\n\n- Pick your starter from every generation, Gen 1 to Gen 9\n\n- Beat walk-through gyms with puzzles, parkour and trainers before the leader, and earn your badges\n\n- Explore Johto and Kanto on one map, on foot, with the story, rivals and Team Rocket\n\n- Climb Victory Road, face Cynthia, then the Elite Four\n\n- Fight giant raid bosses with friends\n\n- Find legendaries in the wild, with their own cutscenes\n\n- Play the Battle Tower, the Battle Factory, the Safari Zone and the villain hideouts\n\n- Build your base: Pokémon work and sleep in beds, eggs and an incubator, berry farming\n\n- Fair economy, trading and an auction house\n\n- Vote every day for a Poké Crate key and coins, with a bonus for a 7-day streak\n\nHOW TO JOIN\n\n- Phone / PC: Play > Servers > Add Server > play.pocketmobs.com, port 19132\n\n- Xbox / PlayStation / Switch: add the friend Pocketmobs, then Play > Friends tab > join PocketMobs\n\n- Walk through PLAY in the lobby, then /redeem POCKETPAL\n\nHelp, events and updates: https://discord.gg/baFFzNFXCr\n\nStore: https://store.pocketmobs.com",
     "image": "",
-    "logo": "",
-    "cover": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/pocketmobs.png",
+    "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/pocketmobs.jpg",
     "gallery": [
       "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/pocketmobs-0.jpg"
     ],
@@ -15294,40 +15287,6 @@
     "source": "https://minecraftpocket-servers.com/server/134032/"
   },
   {
-    "id": "season-10",
-    "name": "Season 10",
-    "ip": "zeqa.net",
-    "port": 19132,
-    "lang": "en",
-    "description": "Welcome to Zeqa\n\nWhat is Zeqa?\n\nZeqa is the largest non-featured Bedrock PvP server in the world.\n\nYou can play with your friends from across the world\n\nWe have servers in North America, Europe, Asia. Australia & Africa\n\nWe have 25+ Gamemodes, Ranked Duels, FFA & Events - With a multitude of settings to customise your experience\n\nHow to join Zeqa?\n\n1. click play its will open your Minecraft.\n\n2. Press play then press server.\n\n3. Find Zeqa on your server list.\n\n4. Press Join server.\n\nRelated links\n\nPress to join our Discord\n\nPress to visit our Store\n\nPress to vote our Server\n\nPress to visit our Youtube",
-    "image": "https://minecraftpocket-servers.com/server/107115/banners/half-banner-3.png",
-    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/season-10.png",
-    "cover": "",
-    "gallery": [
-      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/season-10-0.jpg"
-    ],
-    "country": "United States of America",
-    "version": "26.60",
-    "website": "https://store.zeqa.net/",
-    "discord": "",
-    "tags": [
-      "Hunger Games",
-      "Knockback FFA",
-      "Minigames",
-      "PvP",
-      "Skywars",
-      "Spleef",
-      "Vote Reward",
-      "Survival",
-      "Economy",
-      "SMP",
-      "Cross-Play",
-      "Adventure",
-      "Vanilla"
-    ],
-    "source": "https://minecraftpocket-servers.com/server/107115/"
-  },
-  {
     "id": "sega",
     "name": "Sega",
     "ip": "segamc.net",
@@ -16123,7 +16082,7 @@
   },
   {
     "id": "smilemorecraft-new-dungeons-soon",
-    "name": "Smilemorecraft New Dungeons Soon",
+    "name": "SmileMoreCraft",
     "ip": "mc.smilemorecraft.com",
     "port": 19132,
     "lang": "en",
@@ -16801,35 +16760,6 @@
     "source": "https://minecraftpocket-servers.com/server/105812/"
   },
   {
-    "id": "strike-ffa",
-    "name": "Strike Ffa",
-    "ip": "play.inpvp.net",
-    "port": 19132,
-    "lang": "en",
-    "description": "InPvP is a Minecraft Bedrock Edition network operating several multiplayer servers and experiences across mobile devices, consoles, and Windows.\n\nThe network includes projects such as Mineville Zeqa, MegaSMP, Genwars, and Oneblock Online. Players can discover a variety of gameplay styles, including Earth survival, Prison, Oneblock, Lifesteal, competitive PvP, player economies, progression systems, and community events.\n\nEach InPvP project offers its own worlds, objectives, rankings, and features, giving players a selection of both competitive and progression-focused experiences. Join the network to explore its available servers and find the game mode that suits your playstyle.",
-    "image": "",
-    "logo": "",
-    "cover": "",
-    "gallery": [],
-    "country": "France",
-    "version": "26.60",
-    "website": "https://blog.inpvp.net/",
-    "discord": "",
-    "tags": [
-      "Economy",
-      "LifeSteal",
-      "Prison",
-      "PvP",
-      "Survival",
-      "SMP",
-      "Cross-Play",
-      "Adventure",
-      "Vote Reward",
-      "Vanilla"
-    ],
-    "source": "https://minecraftpocket-servers.com/server/87449/"
-  },
-  {
     "id": "sunrealms",
     "name": "SunRealms",
     "ip": "mps.sunrealms.net",
@@ -17281,6 +17211,42 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/133464/"
+  },
+  {
+    "id": "hive-o-ween",
+    "name": "The Hive",
+    "ip": "hivebedrock.network",
+    "port": 19132,
+    "lang": "en",
+    "description": "The Hive is a large Minecraft Bedrock Edition minigame network offering a wide variety of fast-paced multiplayer experiences.\n\nPlay popular games including BedWars, SkyWars, Murder Mystery, Hide and Seek, DeathRun, Survival Games, Build Battle, Block Drop, Ground Wars, Capture the Flag, Gravity, and more. Compete alone or with friends, earn experience, climb the leaderboards, and unlock new cosmetics as you play.\n\nThe Hive regularly introduces new maps, seasonal events, limited-time modes, and major game updates. With dedicated regions in North America, Europe, and Asia, players are automatically connected to a nearby server for a smoother experience.\n\nJoin The Hive directly from the Featured Servers section of Minecraft Bedrock Edition or connect using the server address.",
+    "image": "",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/hive-o-ween.png",
+    "cover": "",
+    "gallery": [
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-0.jpg",
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-1.jpg",
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-2.jpg",
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/hive-o-ween-3.jpg"
+    ],
+    "country": "France",
+    "version": "1.0.0",
+    "website": "https://playhive.com/",
+    "discord": "",
+    "tags": [
+      "BedWars",
+      "Capture The Flag",
+      "Murder Mystery",
+      "Skywars",
+      "Survival",
+      "PvP",
+      "Economy",
+      "SMP",
+      "Cross-Play",
+      "Adventure",
+      "Vote Reward",
+      "Vanilla"
+    ],
+    "source": "https://minecraftpocket-servers.com/server/87451/"
   },
   {
     "id": "the-original-peaceful-vanilla-club",
@@ -19662,6 +19628,40 @@
       "Vanilla"
     ],
     "source": "https://minecraftpocket-servers.com/server/124362/"
+  },
+  {
+    "id": "season-10",
+    "name": "Zeqa",
+    "ip": "zeqa.net",
+    "port": 19132,
+    "lang": "en",
+    "description": "Welcome to Zeqa\n\nWhat is Zeqa?\n\nZeqa is the largest non-featured Bedrock PvP server in the world.\n\nYou can play with your friends from across the world\n\nWe have servers in North America, Europe, Asia. Australia & Africa\n\nWe have 25+ Gamemodes, Ranked Duels, FFA & Events - With a multitude of settings to customise your experience\n\nHow to join Zeqa?\n\n1. click play its will open your Minecraft.\n\n2. Press play then press server.\n\n3. Find Zeqa on your server list.\n\n4. Press Join server.\n\nRelated links\n\nPress to join our Discord\n\nPress to visit our Store\n\nPress to vote our Server\n\nPress to visit our Youtube",
+    "image": "https://minecraftpocket-servers.com/server/107115/banners/half-banner-3.png",
+    "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/season-10.png",
+    "cover": "",
+    "gallery": [
+      "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/season-10-0.jpg"
+    ],
+    "country": "United States of America",
+    "version": "26.60",
+    "website": "https://store.zeqa.net/",
+    "discord": "",
+    "tags": [
+      "Hunger Games",
+      "Knockback FFA",
+      "Minigames",
+      "PvP",
+      "Skywars",
+      "Spleef",
+      "Vote Reward",
+      "Survival",
+      "Economy",
+      "SMP",
+      "Cross-Play",
+      "Adventure",
+      "Vanilla"
+    ],
+    "source": "https://minecraftpocket-servers.com/server/107115/"
   },
   {
     "id": "zerix-network",

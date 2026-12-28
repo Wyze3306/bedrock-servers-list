@@ -83,7 +83,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Apeiron Craft](http://discord.apeironcraft.id) | `mps.apeironcraft.id` | `19132` | id | Apeiron Craft: Survival santai bareng temen 🇮🇩  Server Minecraft Indonesia, host di Singapore jadi ping aman buat pem... |
 | [ApoloMC Network](https://shadownmc-store.tebex.io/) | `play.shadownmc.lol` | `19132` | es | EL MEJOR SERVER SMP con muy buena comunidad, para todo tipo de jugadores. Contamos conn nuestra modalidad estrella; S... |
 | [Appleks](https://appleks.ru/) | `appleks.ru` | `19132` | ru | Добро пожаловать на сервер appleks, где твоё мастерство выживать и находчивость будут подвержены настоящей проверке! ... |
-| [APPLEMC The Fruitiest Network](https://applemc.fun/) | `play.applemc.fun` | `19132` | en | [Version 1.18 - 1.19] AppleMC is 1 of the largest servers that hosts major events weekly and performs daily updates. ... |
+| [AppleMC](https://applemc.fun/) | `play.applemc.fun` | `19132` | en | [Version 1.18 - 1.19] AppleMC is 1 of the largest servers that hosts major events weekly and performs daily updates. ... |
 | [AppleSMP](https://minecraftservers-list.com/) | `play.applesmp.org` | `19132` | en | Every active Java and Bedrock server, ranked by player votes and updated daily — Survival, SkyBlock, Factions, Prison... |
 | [Aqualand](http://aqualand.u3002.com) | `play.u3002.com` | `19132` | en | Aqualand is a simple cross platform survival server  < Basic rules >  - Respect Others. Respect Yourself.  - Do not G... |
 | [ArabSkills](http://www.arabskills.net) | `arabskills.net` | `19132` | en | 🎮 Step into ArabSkills Network, the ultimate Arabic Minecraft experience!  Join one of the fastest-growing communitie... |
@@ -122,7 +122,6 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Bedrock Zenvairo](https://skycloud.es) | `mc.skycloud.es` | `19132` | es | Una network en español ideal para:  - Jugar a las aventuras en solitario o acompañado: Tenemos varios modos de juego ... |
 | [Bedrockanarchy](http://bedrockanarchy.org) | `bedrockanarchy.org` | `19132` | en | BedrockAnarchy is a vanilla anarchy server for bedrock edition with a map that never resets. There are no set rules s... |
 | [Bedrockia](https://bedrockia.net) | `bedrockia.net` | `19132` | de | # Bedrockia – Erbaue eine gemeinsame Welt  Bedrockia ist ein deutschsprachiger Minecraft-Server für kreative Spieler,... |
-| [Bedwars & New Game](https://www.cubecraft.net/) | `play.cubecraft.net` | `19132` | en | CubeCraft Games is one of the largest and longest-running Minecraft networks, offering a wide selection of multiplaye... |
 | [Belsarun Network](https://belsarun.tebex.io/) | `belsarun.net` | `19132` | es | Belsarun Network \| Survival Semi-Custom  Una nueva aventura comienza aquí. Explora Dungeons, descubre minas llenas d... |
 | [Benwyw](https://www.benwyw.com) | `mc.benwyw.com` | `19132` | en | 🎮 Welcome to Ben’s Minecraft Server!  Looking for a fresh, lag-free Survival experience? Whether you’re on PC, Mobile... |
 | [BerrySMP](https://store.berrysmp.net) | `pe.berrysmp.net` | `19132` | en | Welcome to BerrySMP!  Our community is super friendly and we all love to play on BerrySMP: a java + bedrock crossplay... |
@@ -197,6 +196,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [CrypticMC](https://crypticmc.org) | `bedrock.crypticmc.org` | `19132` | en | CrypticMC is a long-term Minecraft survival server with a world that never resets. No land claims, no rollbacks, and ... |
 | [Crystalgemcraft](https://www.crystalgemcraft.com/) | `mc.crystalgemcraft.com` | `19132` | pt | 💎 CRYSTALGEMCRAFT - Máy Chủ Minecraft SMP/RPG Đầy Huyền Thoại! 💎  Bạn đã sẵn sàng bước vào một thế giới SMP nhiều thú... |
 | [Cubaris](http://www.cubaris.net) | `cubaris.net` | `19132` | en | 🇩🇪 🌐 Willkommen auf Cubaris.net! 🌐  Trete noch heute dem Cubaris Netzwerk bei. Mit bereits hunderten registrierten Sp... |
+| [CubeCraft](https://www.cubecraft.net/) | `play.cubecraft.net` | `19132` | en | CubeCraft Games is one of the largest and longest-running Minecraft networks, offering a wide selection of multiplaye... |
 | [Cubix-Transfer](https://discord.gg/hydramc) | `cubixstudio.eu` | `19132` | fr | Transfering platform, like BCMain  UseFull transfering platform, while adding "StudioCubix" as friends |
 | [Cuborix Network](https://cuborix.com) | `mc.cuborix.com` | `19132` | es | 🚀 ¡Bienvenido a CUBORIX!  El servidor de Minecraft definitivo donde la diversión no tiene límites.  🎮 +20 MODALIDADES... |
 | CuteLand | `play.cutelandmc.ir` | `19132` | en | 🎀 Welcome to CuteLand SMP! 🎀  Looking for a friendly Minecraft Bedrock SMP with fun features and an active community?... |
@@ -251,7 +251,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [EvoraNetwork](https://evoranetwork.xyz) | `play.evoranetwork.xyz` | `19132` | id | EvoraNetwork adalah server Minecraft Indonesia bertema Eco Crystal PvP yang menghadirkan pengalaman bermain survival ... |
 | [Extalia](https://discord.gg/extaliafr) | `extalia.mcbe.fr` | `19132` | fr | # ✨ **__ Extalia - Kitmap ! __** ✨  ═══════════════════  > Extalia un KitMap pas comme les autres qui redéfinit Minec... |
 | F8 Lobby World | `royale.f8studios.net` | `19132` | en | RoyaleMC KitPvP from F8 Network!  Fight other players in our rotating arenas!  Boss Fights, Sumo, and many other even... |
-| [FadeCloud GENS RELEASE IN NOW](http://fadecloud.com/) | `mp.fadecloud.com` | `19132` | en | FadeCloud Network Gens \| Prison \| Dungeons \| Survival \| Tower Defence  Hosting the BEST grinding and tycoon custo... |
+| [FadeCloud](http://fadecloud.com/) | `mp.fadecloud.com` | `19132` | en | FadeCloud Network Gens \| Prison \| Dungeons \| Survival \| Tower Defence  Hosting the BEST grinding and tycoon custo... |
 | [FadeMC](https://fademc.gg) | `fademc.gg` | `19132` | en | Welcome to FadeMC — a never-resetting survival world where your builds, loot, and legacy are permanent. We blend clas... |
 | [Faderealms Network](https://www.minespice.net/) | `pe.minespice.net` | `19132` | en | MineSpice Network [1.13-1.21]  The Best Minecraft Network for JAVA and BEDROCK versions! Experience the best with ZER... |
 | [Faith Avenue](http://faithavenue.org) | `faithavenue.host` | `19132` | en | Welcome to your new paradise!  FaithAvenue is Christian faith focused family friendly city themed network. Our server... |
@@ -278,6 +278,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [FueguitoMc Network](https://fueguitomc.com/) | `mc.fueguitomc.com` | `19132` | es | 🔥 ¡Bienvenido a FueguitoMC! 🔥  La network de Minecraft donde la diversión nunca se apaga.  🌍 IP: fueguitomc.com  📌 Ve... |
 | [Futonium](http://futonium.eu) | `play.futonium.eu` | `19132` | fr | FUTONIUM est un serveur Faction pour Minecraft Bedrock. Ouverture officielle le 21 octobre à 18 h.  Tu pars de zéro d... |
 | FuziVel 1 Jogos 0 | `memorial.ddnsfree.com` | `19132` | pt-BR | Uma história que não pode acabar |
+| [Galaxite](http://Galaxite.net) | `play.galaxite.net` | `19132` | en | Galaxite is a featured Bedrock Edition Minecraft Server, made by Blockception.  Players can choose 6 game modes to pl... |
 | GameLand | `gameland.mcbe.fr` | `19132` | fr | 🇫🇷 : Le mini-jeu de retour en France ! 🇫🇷  GameLand est un serveur de mini-jeux qui en propose plusieurs : le Hikabra... |
 | GamePE | `gamepe.ru` | `19132` | ru | Server MCPE Survival worldwide free without a regular account can join 1.16+ to 1.21.2+ |
 | [GearsMC Skyblock](http://www.gearsmc.org) | `oyna.gearsmc.org` | `19132` | tr | ɢᴇᴀʀꜱᴍᴄ ᴛᴜʀᴋɪʏᴇ – ᴇᴍᴇᴋ ꜱᴋʏʙʟᴏᴄᴋ  Dengeli ekonomi, adil rekabet ve kesintisiz macera!  🚀 Sunucu Hakkında  GearsMC; eme... |
@@ -312,7 +313,6 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Hill MC Server](https://hillsmp.com) | `play.hillsmp.com` | `19132` | en | Hill SMP Minecraft server 🌳 Survival & 💀 Lifesteal • 💰 Economy • ⚔ PvP & Events • 🛡 Friendly Staff • Build, trade, an... |
 | [HimbeerCraftPE](https://play.himbeer.me) | `play.himbeer.me` | `19132` | en | A simple Server with creative-plots, built by lots of talented players.  This is the reloaded version of the old Himb... |
 | [Histeria](https://histeria.fr) | `play.histeria.fr` | `19132` | fr | Serveur Minecraft PvP-Faction !   (English version below)   Chers joueurs,   Permettez-moi de te présenter Histeria !... |
-| [Hive-o-ween](https://playhive.com/) | `hivebedrock.network` | `19132` | en | The Hive is a large Minecraft Bedrock Edition minigame network offering a wide variety of fast-paced multiplayer expe... |
 | [Homeless Shelter](https://playsheltr.pages.dev) | `sheltr.duckdns.org` | `19132` | en | HALLOWEEN NIGHT V3: Saturday 31 October (Halloween), 4pm UK time.  A one-night server event, back for a third round w... |
 | [HomeTown](https://hometownmc.com/) | `smp.hometownmc.com` | `19132` | en | We are a no grief semi-vanilla survival server with a focus on a strong community. Play minecraft the way it was made... |
 | Hotspotkita MC | `mmc.hotspotkita96.my.id` | `19132` | id | No description provided. |
@@ -339,6 +339,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [InertiaMC](https://inertiamc.net) | `mps.inertiamc.net` | `19132` | en | InertiaMC mixes classic LifeSteal combat with a custom generator economy. Every fight matters here because winning st... |
 | [Infection Network](https://tienda.infection.fun/) | `infection.fun` | `19132` | es | Infection Network es un servidor donde siempre escuchamos a la comunidad y hacemos lo mejor para mejorar día a día, c... |
 | [Infinite Games](http://shop.skyblockpe.com) | `play.skyblockpe.com` | `19132` | en | Welcome to SkyBlockPE  We are an amazing Skyblock server with awesome people like you! Join today and build your own ... |
+| [InPvP](https://blog.inpvp.net/) | `play.inpvp.net` | `19132` | en | InPvP is a Minecraft Bedrock Edition network operating several multiplayer servers and experiences across mobile devi... |
 | [InsanityCraft](https://www.insanitycraft.net/) | `mps.insanitycraft.net` | `19132` | en | [1.21] InsanityCraft is one of the oldest networks in the world with the most popular game modes! With over a decade ... |
 | [InstaCraft Survival](https://www.myinstacraft.com/) | `mc.myinstacraft.com` | `19132` | en | 🌿 InstaCraft Survival — friendly, no-grief community since March 2020.  ⚙️ Java-style survival mechanics with Java + ... |
 | [Invalid Server](http://www.capenw.org) | `bedrock.capenw.org` | `19132` | tr | Cape Network Türkiyenin Java - Bedrock Sunucusu!  Girişler: Java & Bedrock  Version: 1.16.5+ Java Sürümleri & Tüm Bed... |
@@ -390,7 +391,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [LifeMC](http://Store.LifeMC.net) | `lifemc.net` | `19132` | en | Welcome to LifeMC, a highly competitive, feature-rich Minecraft survival experience where every decision matters, eve... |
 | [Lifesteal SMP](https://store.lifestealsmp.com) | `mps.lifestealsmp.com` | `19132` | en | We are a semi-vanilla Minecraft server with a unique feature where you can steal hearts from other players. PvP is al... |
 | Lime Kitmap | `lime-mc.eu` | `19132` | fr | No description provided. |
-| [Linesia](https://www.linesia.net/) | `play.linesia.net` | `19132` | fr | Linesia est un serveur Minecraft Mcpe/Bedrock axé sur le mode de jeu KitMap, une expérience divertissante riche en Pv... |
+| [Linesia](https://www.linesia.net/) | `play.linesia.net` | `19132` | fr | Linesia is a Minecraft Bedrock server built around PvP: KitMap (kits, factions and the Warzone) and KitFFA, playable ... |
 | [LivaMC Network](https://livamc.com/) | `bedrock.livamc.com` | `19132` | tr | LivaMC — Türk Minecraft Sunucusu: SMP, SkyBlock, Towny ve BoxPvP  📱 Bedrock IP: bedrock.livamc.com (port 19132) \| 🌐 ... |
 | [Longplay](https://longplay.sk) | `longplay.sk` | `19132` | cs | Pripoj sa na náš Discord a všetko sa tam dozvieš...  ale RPG Survival, ranky, čarovne chestky a množstvo iných veci ť... |
 | [Loot](https://loot.team) | `loot.team` | `19132` | en | Semi-vanilla Minecraft server with PvP and a minimal set of QoL features: /home, /tpa, /spawn and private messages. N... |
@@ -434,7 +435,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Mineplex Games](https://www.mineplex.com/) | `play.mineplex.com` | `19132` | en | THE RETURN OF MINEPLEX   Hello everyone!  A few years ago, Mineplex shut down with a promise that it would return. To... |
 | [Minesive](http://store.minesive.com) | `be.minesive.com` | `19132` | id | Minesive New Era |
 | [MineSpazio](https://tienda.minespazio.com/) | `db.minespazio.com` | `19132` | en | No description provided. |
-| [MineSuperior TOWNY SKYBLOCK SURVIVAL](https://store.minesuperior.net/) | `br.mcs.gg` | `19132` | en | Discover MineSuperior – your ultimate 1.21 Minecraft: Java Edition destination, meticulously curated by a seasoned ma... |
+| [MineSuperior](https://store.minesuperior.net/) | `br.mcs.gg` | `19132` | en | Discover MineSuperior – your ultimate 1.21 Minecraft: Java Edition destination, meticulously curated by a seasoned ma... |
 | [Minezinho](https://minezinho.com/) | `jogar.minezinho.com` | `19132` | pt-BR | Seja parte do maior e mais acolhedor servidor de Minecraft da comunidade brasileira! No Minezinho, oferecemos uma exp... |
 | MioMC | `miomc.top` | `19132` | zh | No description provided. |
 | [ModsCraft](https://craft.pe/) | `play.modscraft.net` | `19132` | ru | :: ModsCraft :: 1.1-1.20 . |
@@ -456,7 +457,6 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Nethergames](https://nethergames.org) | `play.nethergames.org` | `19132` | en | Welcome to the NetherGames Network!  We're a friendly community-based Minecraft Bedrock Edition server network (and a... |
 | [Netherite](http://netherite.gg) | `mps.netherite.gg` | `19132` | en | Netherite is an innovative, qualitative, and unique Minecraft Network focused on the game modes SMP, Lifesteal, and S... |
 | [NetherixMC](https://netherixmc.net) | `oyna.netherixmc.net` | `19132` | tr | 🔥 NETHERIXMC – FACTION Dünyasına Hoş Geldin! 🔥  Olağanüstü bir Faction deneyimi seni bekliyor! Strateji, takım savaşı... |
-| [New Game Blasterwars](http://Galaxite.net) | `play.galaxite.net` | `19132` | en | Galaxite is a featured Bedrock Edition Minecraft Server, made by Blockception.  Players can choose 6 game modes to pl... |
 | [Newwind](https://newwindserver.com) | `craft.newwindserver.com` | `19132` | en | Minecraft survival with clans, dungeons, quests, PVP, events, and hundreds of custom items, all while preserving the ... |
 | NexusPE OP Factions | `play.nexuspe.net` | `19132` | en | No description provided. |
 | [Nitrogen Survival](https://linktr.ee/nitro.net) | `play.nitrogen.zone` | `19132` | en | Welcome to Nitrogen. Our server has the most loyal community in Minecraft. We're a Network that offers Skyblock, Surv... |
@@ -562,7 +562,6 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Scmain](https://ldp.scmain.com/) | `ldp.scmain.com` | `19132` | en | LDP SMP is no wiping server*, where you earn ≈3$ by play**.  Dynamic prices ingame shop(items growing and falling lik... |
 | [Sdt-x](http://www.sdt-x.top) | `mc.sdt-x.top` | `19132` | zh | 𝓜𝓲𝓷𝓮𝓬𝓻𝓪𝓯𝓽 𝓑𝓮𝓭𝓻𝓸𝓬𝓴 𝓢𝓓𝓣-𝓧 𝐒𝐤𝐲𝐁𝐋𝐨𝐜𝐤 𝓢𝓮𝓻𝓿𝓮𝓻  ✨ 我們是 純基岩版 海島生存 伺服器  🎉 更多資訊請關注我們的官方平台 🎉  🌟 遊戲特色 🌟  🔹 遊戲幣VIP、地圖: 玩家可於遊戲內賺取 "金... |
 | Seas | `seasia.fun` | `19132` | id | No description provided. |
-| [Season 10](https://store.zeqa.net/) | `zeqa.net` | `19132` | en | Welcome to Zeqa  What is Zeqa?  Zeqa is the largest non-featured Bedrock PvP server in the world.  You can play with ... |
 | [Sega](http://cora.land) | `segamc.net` | `19132` | en | No description provided. |
 | SekaiSMP | `sekai.hopto.org` | `19132` | id | No description provided. |
 | [SeliBox Ждет именно тебя](https://t.me/seliboxpvp) | `selibox.minerent.io` | `19132` | en | No description provided. |
@@ -590,7 +589,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Skycrafters](http://skycraftermc.net) | `play.skycraftersmc.net` | `19132` | en | Skycrafters is a crossplay Minecraft network where Java and Bedrock players build side by side. Hosted in an Australi... |
 | [SkyHold](https://skyhold.in) | `skyhold.in` | `19132` | en | Welcome to SkyHold, a skyblock server for Minecraft Bedrock Edition. Start on a block of grass over the void and grow... |
 | Slayne MCPE | `slayne-mcpe.fr` | `19132` | fr | No description provided. |
-| [Smilemorecraft New Dungeons Soon](https://www.smilemorecraft.com/) | `mc.smilemorecraft.com` | `19132` | en | Come join the fastest growing SMP on Minecraft! 💖 SmileMoreCraft is a 1.21+ Survival Server that NEVER WIPES! We have... |
+| [SmileMoreCraft](https://www.smilemorecraft.com/) | `mc.smilemorecraft.com` | `19132` | en | Come join the fastest growing SMP on Minecraft! 💖 SmileMoreCraft is a 1.21+ Survival Server that NEVER WIPES! We have... |
 | [SMP Server](https://www.astrocraft.org) | `mcps.astrocraft.org` | `19132` | en | 🌌 Astro SMP – Where the Entire Server Shapes the World  The world doesn't start infinite... you unlock it together.  ... |
 | [Snug SMP](https://store.snugsmp.com) | `mc.snugsmp.com` | `19132` | en | SnugSMP has been running for around eight months and regularly has 20 to 50 players online, so there is almost always... |
 | Soki Network | `play.petradox.xyz` | `19132` | id | Survival RPG Server with many Features! |
@@ -613,7 +612,6 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Starmcvn](http://starmcvn.com/) | `pe.starmcvn.com` | `19132` | en | STARMCVN NETWORK [1.16.5 - 1.19+]  Discord: starmcvn.com/discord  Đây là server chơi chung giữ mcpc và mcbe  Server k... |
 | [StormyLand 101 Anarchy](https://stormyland.org) | `anarchy.stormyland.org` | `19132` | en | StormyLand Network is a Bedrock/Java crossplay anarchy network with no rules, make friends, gather resources, and hav... |
 | [StormyLand Survival](https://stormyland.org) | `survival.stormyland.org` | `19132` | en | NOTE: This is a Whitelisted Server, you need to join the StormyLand Discord, and either message me or submit your Gam... |
-| [Strike Ffa](https://blog.inpvp.net/) | `play.inpvp.net` | `19132` | en | InPvP is a Minecraft Bedrock Edition network operating several multiplayer servers and experiences across mobile devi... |
 | [SunRealms](https://sunrealms.net) | `mps.sunrealms.net` | `19132` | en | SunRealms - Best Minecraft Gens, Prison, Skyblock, Survival, Dungeons & Cobblemon Server 2026  IP: mps.sunrealms.net ... |
 | [SuomiCraft PE](https://suomicraftpe.ddns.net/) | `suomicraftpe.ddns.net` | `19132` | en | SuomiCraft PE is a Finnish Minecraft Bedrock Edition server featuring various minigames and gamemodes.  We have on th... |
 | [SuperCraft Network](https://tienda.supercraft.es/) | `bedrock.supercraft.es` | `19132` | es | Servidor Java & Bedrock No Premium & Premium  IP: mc.supercraft.es  Puerto para Bedrock: 19132  Reglas  https://www.s... |
@@ -629,6 +627,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | The Best SMP Ever | `kiwismp.fun` | `19132` | en | No description provided. |
 | [The Cavern](https://thecavern.net) | `mc.thecavern.net` | `19132` | en | The Cavern is a peaceful 1.21 economy based Survival Towny server, with the sole purpose of providing a unique experi... |
 | The heavan Reborn | `rth2.ddns.net` | `19132` | zh | 此房為重度模組房 怪物已不同以往請特別小心 (此房僅使用市集模組）  新增了數種別具風格的強大boss  還有新礦洞 新結構 新生態  各個模組細節都在開局說明書裡 請找個地方保留好 以備不時之需  後期有到下界推薦先挖石英 可合成強... |
+| [The Hive](https://playhive.com/) | `hivebedrock.network` | `19132` | en | The Hive is a large Minecraft Bedrock Edition minigame network offering a wide variety of fast-paced multiplayer expe... |
 | [The original Peaceful Vanilla Club](https://www.peacefulvanilla.club) | `bedrock.peacefulvanilla.club` | `19132` | en | ✅ No Fast Travel: Wander and Explore!  Say goodbye to teleportation on this semi-vanilla server. No /tp, /tpa, or /wa... |
 | The Server Of Pupperzak | `bsf1.exaroton.me` | `19132` | en | No description provided. |
 | Themclife SMP | `themclifesmp.com` | `19132` | en | Hey! We're THEMCLIFE SMP, a small, friendly Towny survival server that Java and Bedrock players share.  **What you'll... |
@@ -708,6 +707,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [ZedMC](https://zdmc.ir) | `play.zdmc.ir` | `19132` | en | ZedMC is an Iranian Minecraft server featuring Java & Bedrock cross-play, SMP survival, and a free-to-play experience... |
 | [ZenPvP](http://www.zenpvp.net) | `br.zenpvp.net` | `19132` | en | ZenPvP Network  Prison \| Skyblock \| Factions \| Survival \| Gens  We stride to provide the "Ultimate Experience" to... |
 | [ZenyLand](https://zenyland.com) | `play.zenyland.com` | `19132` | id | 🌏 ZenyLand merupakan sebuah server Minecraft yang support semua platform. Mulai dari Java, Bedrock, MCPE, Xbox, PS. K... |
+| [Zeqa](https://store.zeqa.net/) | `zeqa.net` | `19132` | en | Welcome to Zeqa  What is Zeqa?  Zeqa is the largest non-featured Bedrock PvP server in the world.  You can play with ... |
 | [Zerix Network](https://zerix.ml) | `zerix.ml` | `19132` | en | Zerix Network  is a competitive MCBE PvP server, built with passion since 2018.  MCBEPVP is Zerix’s global Practice P... |
 | Üstü Tekno MC Üstü | `oyna.teknomc.net` | `19132` | tr | 🌲Survival🌲  ⚒️MCPE⚒️  🌹Çok güzel sunucu herkesi bekleriz.🌹  📜Bu güzel sunucuyu herkese tanıtmak için açtım hesapı.📜 |
 | [ʚ ESKMC NETWORK ɞ](https://tienda.eskmc.net/) | `eskmc.net` | `19132` | es | Servidor de BoxPvP con una gran variedad, entra y prueba! |
