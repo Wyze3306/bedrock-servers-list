@@ -48,7 +48,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 ## Server list
 
 <!-- SERVERS:START -->
-**661 servers** · languages: `en` 394, `fr` 46, `id` 39, `tr` 38, `es` 32, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
+**662 servers** · languages: `en` 394, `fr` 47, `id` 39, `tr` 38, `es` 32, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
 
 | Server | IP | Port | Lang | Description |
 |---|---|---|---|---|
@@ -451,6 +451,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | [Mythblock](https://mythblock.me) | `mythblock.me` | `19132` | en | MythBlock  A OneBlock server that goes far beyond one block  Java: mythblock.me \| Bedrock: mythblock.me, Port 19132 ... |
 | Nasty God | `nasty-god.duckdns.org` | `19132` | en | Smp.pvp.rpg |
 | NationMC Earth | `nationmc.net` | `19132` | en | NationMC is a next-generation Earth SMP running on a custom 1:500 Earth world, where you and your friends can build r... |
+| [NationsGlory](https://nationsglory.fr/) | `ngbe.gg` | `19132` | fr | Survie modée , earth , pays et pvp |
 | NauticMC Bedrock | `bedrock.nauticmc.net` | `19132` | en | Server for Minecraft 1.19.80 Active HCF |
 | Navalia | `navaliamc.fr` | `19132` | fr | Un très bon serveur KitMines (mélange de KitMap et KitMines) |
 | [Neolya PvP Faction](https://neolya.ddns.net) | `neolya.ddns.net` | `19132` | fr | Neolya est un serveur PvP Faction dont le but est de dominer le serveur! |
