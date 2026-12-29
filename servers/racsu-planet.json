@@ -1,0 +1,18 @@
+{
+  "name": "Racsu Planet",
+  "ip": "play.racsu.com",
+  "port": 19132,
+  "description": "Servidor de Minecraft Skyblock en español con Crossplay entre Java y Bedrock. Comienza en tu propia isla flotante, supera dungeons cooperativas con jefes, sube de nivel en minas progresivas, automatiza con minions y comercia en una economía dinámica con casa de subastas. Interfaz y mecánicas propias sin necesidad de mods.",
+  "lang": "es",
+  "logo": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/logos/racsu-planet.png",
+  "cover": "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/covers/racsu-planet.jpg",
+  "gallery": [
+    "https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/art/gallery/racsu-planet-0.jpg"
+  ],
+  "country": "Chile",
+  "website": "https://racsu.com",
+  "discord": "https://discord.com/invite/c9BGhDMd2J",
+  "tags": [
+    "Skyblock"
+  ]
+}
