@@ -48,7 +48,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 ## Server list
 
 <!-- SERVERS:START -->
-**662 servers** · languages: `en` 394, `fr` 47, `id` 39, `tr` 38, `es` 32, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
+**663 servers** · languages: `en` 394, `fr` 47, `id` 39, `tr` 38, `es` 33, `de` 28, `pt-BR` 22, `ru` 17, `zh` 10, `vi` 6, `pl` 6, `ja` 4
 
 | Server | IP | Port | Lang | Description |
 |---|---|---|---|---|
@@ -527,6 +527,7 @@ curl -s https://raw.githubusercontent.com/Wyze3306/bedrock-servers-list/main/ser
 | PvPCraft MG | `play.pvpcraft.ru` | `19132` | en | Pvp |
 | [PvpSMP](https://www.pvpsmp.com) | `mcps.pvpsmp.net` | `19132` | en | PVPSMP is a dual-mode server network with one shared economy and a ton of great features. Players can choose and easi... |
 | [qHash](https://hashcube.net) | `oyna.hashcube.net` | `19132` | tr | 2016'dan bu yana Minecraft: Bedrock Edition sürümünde Türkiye'nin en büyük sunucusu olan HashCube, günümüzde SkyBlock... |
+| [Racsu Planet](https://racsu.com) | `play.racsu.com` | `19132` | es | Servidor de Minecraft Skyblock en español con Crossplay entre Java y Bedrock. Comienza en tu propia isla flotante, su... |
 | Ragemine | `tpm.ragemine.net` | `19132` | es | Accesibilidad Atlética Total La profunda devoción por la actividad física que define el carácter del ciudadano venezo... |
 | Raidlands | `raidlands.org` | `19132` | en | Welcome to Raid Lands, in the server you must protect your base to prevent players from raiding and destroying your b... |
 | [RainyPvP](https://rainypvp.net) | `play.rainypvp.net` | `19132` | en | RainyPvP  Looking for a Bedrock Server with multiple features and creative ideas? We got all of that!  It Contains:  ... |
